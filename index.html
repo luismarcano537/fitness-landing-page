@@ -10,87 +10,100 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="logo" href="#" aria-label="Fitness App">
-      F
-    </a>
+  <input class="theme-toggle" type="checkbox" id="theme-toggle" aria-label="Ativar dark mode">
 
-    <a class="download-button" href="#">
-      Download
-    </a>
-  </header>
-
-  <main>
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <h1 id="hero-title">O único app que você precisa para monitorar sua saúde física</h1>
-      </div>
-
-      <div class="hero-visual">
-        <img src="assets/print_1.png" alt="Tela principal do aplicativo fitness">
-      </div>
-
-      <div class="hero-highlights" aria-label="Pontos-chave do aplicativo">
-        <p><span>❤️</span> Saúde</p>
-        <p><span>🏃</span> Exercícios</p>
-        <p><span>😎</span> Amigos</p>
-      </div>
-    </section>
-
-    <section class="features" aria-labelledby="features-title">
-      <div class="section-heading">
-        <h2 id="features-title">Tudo para cuidar melhor do seu ritmo</h2>
-        <p>Acompanhe hábitos, treinos e conexões em uma experiência simples e direta.</p>
-      </div>
-
-      <div class="feature-row">
-        <div class="feature-image">
-          <img src="assets/print_2.png" alt="Tela do aplicativo com contagem de calorias">
-        </div>
-
-        <div class="feature-content">
-          <span>Nutrição</span>
-          <h3>Controle suas calorias sem complicar a rotina</h3>
-          <p>Registre sua alimentação e visualize o consumo diário com clareza, mantendo seus objetivos sempre fáceis de acompanhar.</p>
-        </div>
-      </div>
-
-      <div class="feature-row feature-row-reverse">
-        <div class="feature-image">
-          <img src="assets/print_3.png" alt="Tela do aplicativo com exercícios específicos">
-        </div>
-
-        <div class="feature-content">
-          <span>Treinos</span>
-          <h3>Escolha exercícios que combinam com o seu momento</h3>
-          <p>Organize caminhadas, corridas ao ar livre e treinos funcionais de força em uma jornada prática para evoluir no seu ritmo.</p>
-        </div>
-      </div>
-
-      <div class="feature-row">
-        <div class="feature-image">
-          <img src="assets/print_4.png" alt="Tela do aplicativo para compartilhar evolução com amigos">
-        </div>
-
-        <div class="feature-content">
-          <span>Comunidade</span>
-          <h3>Compartilhe progresso com quem treina com você</h3>
-          <p>Conecte-se com amigos, acompanhe conquistas e transforme a constância em algo mais leve, social e motivador.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="cta" aria-labelledby="cta-title">
-      <h2 id="cta-title">Comece hoje a acompanhar sua evolução</h2>
-      <a class="download-button download-button-large" href="#">
-        Download
+  <div class="page">
+    <header class="site-header">
+      <a class="logo" href="#" aria-label="Fitness App">
+        F
       </a>
-      <p>Totalmente gratuito</p>
-    </section>
-  </main>
 
-  <footer class="site-footer">
-    <p>Todos os direitos reservados - Projeto de estudo e práticas de desenvolvimento</p>
-  </footer>
+      <div class="header-actions">
+        <label class="theme-switch" for="theme-toggle">
+          <span class="theme-switch-text">Dark mode</span>
+          <span class="theme-switch-track" aria-hidden="true">
+            <span class="theme-switch-thumb"></span>
+          </span>
+        </label>
+
+        <a class="download-button" href="#">
+          Download
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <h1 id="hero-title">O único app que você precisa para monitorar sua saúde física</h1>
+        </div>
+
+        <div class="hero-visual">
+          <img src="assets/print_1.png" alt="Tela principal do aplicativo fitness">
+        </div>
+
+        <div class="hero-highlights" aria-label="Pontos-chave do aplicativo">
+          <p><span>❤️</span> Saúde</p>
+          <p><span>🏃</span> Exercícios</p>
+          <p><span>😎</span> Amigos</p>
+        </div>
+      </section>
+
+      <section class="features" aria-labelledby="features-title">
+        <div class="section-heading">
+          <h2 id="features-title">Tudo para cuidar melhor do seu ritmo</h2>
+          <p>Acompanhe hábitos, treinos e conexões em uma experiência simples e direta.</p>
+        </div>
+
+        <div class="feature-row">
+          <div class="feature-image">
+            <img src="assets/print_2.png" alt="Tela do aplicativo com contagem de calorias">
+          </div>
+
+          <div class="feature-content">
+            <span>Nutrição</span>
+            <h3>Controle suas calorias sem complicar a rotina</h3>
+            <p>Registre sua alimentação e visualize o consumo diário com clareza, mantendo seus objetivos sempre fáceis de acompanhar.</p>
+          </div>
+        </div>
+
+        <div class="feature-row feature-row-reverse">
+          <div class="feature-image">
+            <img src="assets/print_3.png" alt="Tela do aplicativo com exercícios específicos">
+          </div>
+
+          <div class="feature-content">
+            <span>Treinos</span>
+            <h3>Escolha exercícios que combinam com o seu momento</h3>
+            <p>Organize caminhadas, corridas ao ar livre e treinos funcionais de força em uma jornada prática para evoluir no seu ritmo.</p>
+          </div>
+        </div>
+
+        <div class="feature-row">
+          <div class="feature-image">
+            <img src="assets/print_4.png" alt="Tela do aplicativo para compartilhar evolução com amigos">
+          </div>
+
+          <div class="feature-content">
+            <span>Comunidade</span>
+            <h3>Compartilhe progresso com quem treina com você</h3>
+            <p>Conecte-se com amigos, acompanhe conquistas e transforme a constância em algo mais leve, social e motivador.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta" aria-labelledby="cta-title">
+        <h2 id="cta-title">Comece hoje a acompanhar sua evolução</h2>
+        <a class="download-button download-button-large" href="#">
+          Download
+        </a>
+        <p>Totalmente gratuito</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Todos os direitos reservados - Projeto de estudo e práticas de desenvolvimento</p>
+    </footer>
+  </div>
 </body>
 </html>
